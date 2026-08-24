@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Video Automation — Experimental AI Video Pipeline</title>
+<meta name="description" content="Video Automation is an experimental platform for AI-driven short-form video generation, processing and publication workflows, currently under development and testing.">
+<link rel="icon" type="image/png" href="./assets/favicon.png">
+<link rel="apple-touch-icon" href="./assets/favicon.png">
+<meta property="og:title" content="Video Automation — Experimental AI Video Pipeline">
+<meta property="og:description" content="An experimental platform for AI-driven short-form video generation, processing and publication workflows.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="./assets/favicon.png">
+<link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a href="./index.html" class="brand">
+      <svg class="brand-mark" viewBox="0 0 68 68" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <defs>
+          <linearGradient id="markGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#4c8dff"/>
+            <stop offset="100%" stop-color="#ffffff"/>
+          </linearGradient>
+        </defs>
+        <polygon points="20,15 20,53 50,34" fill="url(#markGrad)"/>
+      </svg>
+      Video Automation
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="./index.html" aria-current="page">Home</a>
+      <a href="./terms.html">Terms of Service</a>
+      <a href="./privacy.html">Privacy Policy</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero" style="border-bottom:1px solid var(--border);">
+    <div class="wrap">
+      <span class="eyebrow"><span class="dot"></span>Experimental project</span>
+      <h1>Automating the path from generated video to published content.</h1>
+      <p class="lede">
+        Video Automation is an experimental platform exploring how AI-generated short-form video can move
+        through a structured pipeline — from generation to processing, queuing and, eventually,
+        publication on social platforms.
+      </p>
+      <p class="notice-line">
+        Experimental Project — Video Automation is currently under development and testing.
+        Features, integrations and functionality may change during the development process.
+      </p>
+
+      <div class="pipeline" aria-label="Video processing pipeline">
+        <div class="pipeline-track">
+          <div class="pipeline-line" aria-hidden="true"></div>
+          <div class="pipeline-node">
+            <div class="marker">01</div>
+            <div class="label">Generate</div>
+            <div class="desc">AI-driven creation of short-form video content.</div>
+          </div>
+          <div class="pipeline-node">
+            <div class="marker">02</div>
+            <div class="label">Process</div>
+            <div class="desc">Automated handling of generated media.</div>
+          </div>
+          <div class="pipeline-node">
+            <div class="marker">03</div>
+            <div class="label">Queue</div>
+            <div class="desc">Organizing content for scheduled release.</div>
+          </div>
+          <div class="pipeline-node">
+            <div class="marker">04</div>
+            <div class="label">Publish</div>
+            <div class="desc">Integration with social platforms, starting with TikTok.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="status">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Project status</span>
+        <h2>Where this project stands today</h2>
+        <p>Video Automation is not a finished product. It is an active research and development effort, and the status below reflects that honestly.</p>
+      </div>
+      <div class="status-grid">
+        <div class="status-card">
+          <span class="tag">Stage</span>
+          <h3>Experimental</h3>
+          <p>Core concepts and workflows are being explored and validated. Design decisions may change as the project evolves.</p>
+        </div>
+        <div class="status-card">
+          <span class="tag">Stage</span>
+          <h3>Development</h3>
+          <p>The generation, processing and queuing pipeline is under active development, with new capabilities added incrementally.</p>
+        </div>
+        <div class="status-card">
+          <span class="tag">Stage</span>
+          <h3>Testing</h3>
+          <p>Integrations with third-party platforms, including TikTok, are being tested for technical validation rather than public release.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how-it-works">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">How it works</span>
+        <h2>A structured pipeline, from idea to publication</h2>
+        <p>The system is organized as a sequence of stages. Each stage has a single responsibility, which keeps the pipeline predictable as it evolves.</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <span class="num">01</span>
+          <div>
+            <h3>Generation</h3>
+            <p>Short-form video content is generated using AI-driven techniques, based on defined inputs and parameters.</p>
+          </div>
+        </div>
+        <div class="step">
+          <span class="num">02</span>
+          <div>
+            <h3>Processing</h3>
+            <p>Generated media is processed and prepared, tracking status throughout the automated workflow.</p>
+          </div>
+        </div>
+        <div class="step">
+          <span class="num">03</span>
+          <div>
+            <h3>Queuing</h3>
+            <p>Processed videos are organized into a publication queue, allowing content to be reviewed and scheduled.</p>
+          </div>
+        </div>
+        <div class="step">
+          <span class="num">04</span>
+          <div>
+            <h3>Publication</h3>
+            <p>Queued content can be published through integrations with social platforms, starting with TikTok as the initial integration target.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="technology">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Technology</span>
+        <h2>Built as a modular automation pipeline</h2>
+        <p>Rather than a single monolithic tool, the project is structured around independent stages that communicate through a defined workflow.</p>
+      </div>
+      <div class="tech-list">
+        <div class="tech-item">
+          <h3>AI-based generation</h3>
+          <p>Automated creation of short-form video content as the entry point of the pipeline.</p>
+        </div>
+        <div class="tech-item">
+          <h3>Automated processing</h3>
+          <p>Structured handling of media as it moves through the system.</p>
+        </div>
+        <div class="tech-item">
+          <h3>Publication queue</h3>
+          <p>A queuing layer that organizes processed content ahead of publication.</p>
+        </div>
+        <div class="tech-item">
+          <h3>Integration layer</h3>
+          <p>A modular layer designed to connect the pipeline to third-party platform APIs.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="integrations">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Integrations</span>
+        <h2>Platform integrations, evaluated one at a time</h2>
+        <p>Integrations are being validated individually, starting with a single platform, rather than assumed upfront.</p>
+      </div>
+      <div class="integration-card">
+        <div>
+          <h3>TikTok</h3>
+          <p>Initial integration target for automated publication. Currently in technical testing and subject to TikTok's own platform policies and review process.</p>
+        </div>
+        <span class="status-pill">In testing</span>
+      </div>
+      <p style="margin-top:20px; color:var(--text-faint); font-size:14px; max-width:60ch;">
+        Additional platform integrations may be considered in the future. Any integration is subject to change,
+        suspension or removal as the project evolves and as third-party platform requirements change.
+      </p>
+    </div>
+  </section>
+
+  <section id="experimental-development">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Experimental development</span>
+        <h2>Built in the open, still taking shape</h2>
+      </div>
+      <div class="callout">
+        <h3>Experimental Project Notice</h3>
+        <p>
+          Video Automation is currently under active development and technical testing. Some features,
+          integrations and workflows are experimental and may change, be modified, temporarily unavailable
+          or removed as the project evolves.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Contact</span>
+        <h2>Get in touch</h2>
+      </div>
+      <div class="contact-box">
+        <p>Video Automation is an experimental project in active development.</p>
+        <p>A dedicated public contact channel has not yet been published. Contact details will be added here as the project matures.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-meta">Video Automation — Experimental Project</div>
+    <div class="footer-links">
+      <a href="./terms.html">Terms of Service</a>
+      <a href="./privacy.html">Privacy Policy</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function () {
+    var isOpen = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+  });
+</script>
+
+</body>
+</html>
